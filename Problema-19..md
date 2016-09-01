@@ -1,0 +1,1 @@
+19. Encontrar la suma de los enteros del 1 al 1000.
