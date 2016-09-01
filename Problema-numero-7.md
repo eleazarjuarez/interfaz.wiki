@@ -1,0 +1,1 @@
+Determinar si un numero dado es divisible entre 14 
